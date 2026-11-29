@@ -38,22 +38,22 @@ x install gitleaks
 
 ## 流行度
 
-- **Star**: 31,397 · **Fork**: 2,418 · **开放 issue**: 1,011 · **贡献者**: 215
+- **Star**: 31,415 · **Fork**: 2,422 · **开放 issue**: 1,011 · **贡献者**: 215
 
 ## 累计统计
 
-- **发布数**: 190 · **已合并 PR**: 698 · **开放 PR**: 271 · **已关闭 issue**: 720 · **开放 issue**: 291 · **提交数**: 1293
+- **发布数**: 190 · **已合并 PR**: 698 · **开放 PR**: 272 · **已关闭 issue**: 720 · **开放 issue**: 291 · **提交数**: 1293
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 37 | 0 | 9 | 0 |
-| last60d | 2026-09-29 | 0 | 0 | 61 | 1 | 23 | 0 |
-| 90d | 2026-08-30 | 0 | 1 | 70 | 3 | 27 | 1 |
-| last180d | 2026-06-01 | 0 | 5 | 130 | 7 | 48 | 5 |
-| 360d | 2025-12-03 | 1 | 13 | 191 | 19 | 73 | 17 |
-| last720d | 2024-12-08 | 22 | 115 | 220 | 84 | 144 | 175 |
+| 30d | 2026-10-30 | 0 | 0 | 38 | 0 | 8 | 0 |
+| last60d | 2026-09-30 | 0 | 0 | 60 | 1 | 23 | 0 |
+| 90d | 2026-08-31 | 0 | 1 | 71 | 3 | 27 | 1 |
+| last180d | 2026-06-02 | 0 | 5 | 131 | 7 | 48 | 5 |
+| 360d | 2025-12-04 | 1 | 13 | 192 | 19 | 73 | 17 |
+| last720d | 2024-12-09 | 22 | 114 | 221 | 84 | 144 | 175 |
 
 ## Release 资产
 
@@ -71,6 +71,24 @@ x install gitleaks
 | [gitleaks_8.30.1_windows_x32.zip](https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_windows_x32.zip) | 7.5 MiB | `native/win/x64` |
 | [gitleaks_8.30.1_windows_x64.zip](https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_windows_x64.zip) | 8.0 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/gitleaks) 上共有 **61** 个发行版报告此项目。**23** 个 ✅ 已是最新上游版本，**32** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `8.26.0` | ⚠️ outdated |
+| Debian 14 | `8.26.0` | ⚠️ outdated |
+| Debian 13 | `8.16.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `8.16.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `8.16.0` | ⚠️ outdated |
+| Arch | `8.30.1` | ✅ latest |
+| Homebrew | `8.30.1` | ✅ latest |
+| Fedora rawhide | `8.30.1` | ✅ latest |
+| Nix unstable | `8.30.1` | ✅ latest |
+| Alpine edge | `8.30.1` | ✅ latest |
+| openSUSE Tumbleweed | `8.30.1` | ✅ latest |
+
 ## 改进这些数据
 
 gitleaks 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `gitleaks` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -80,4 +98,4 @@ gitleaks 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T07:31:00Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T07:04:06Z._
