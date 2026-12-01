@@ -38,22 +38,22 @@ Total: **21,659** lines of code across **271** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 31,440 · **Forks**: 2,425 · **Open issues**: 1,013 · **Contributors**: 215
+- **Stars**: 31,472 · **Forks**: 2,427 · **Open issues**: 1,014 · **Contributors**: 215
 
 ## Totals (cumulative)
 
-- **Releases**: 190 · **Merged PRs**: 698 · **Open PRs**: 275 · **Closed issues**: 720 · **Open issues**: 293 · **Commits**: 1293
+- **Releases**: 190 · **Merged PRs**: 698 · **Open PRs**: 276 · **Closed issues**: 721 · **Open issues**: 293 · **Commits**: 1293
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 39 | 0 | 10 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 62 | 1 | 24 | 0 |
-| 90d | 2026-09-01 | 0 | 1 | 71 | 3 | 28 | 1 |
-| last180d | 2026-06-03 | 0 | 5 | 132 | 7 | 47 | 4 |
-| 360d | 2025-12-05 | 1 | 13 | 195 | 19 | 75 | 16 |
-| last720d | 2024-12-10 | 22 | 114 | 224 | 84 | 146 | 175 |
+| 30d | 2026-11-01 | 0 | 0 | 40 | 1 | 10 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 63 | 2 | 24 | 0 |
+| 90d | 2026-09-02 | 0 | 1 | 71 | 4 | 28 | 1 |
+| last180d | 2026-06-04 | 0 | 4 | 131 | 8 | 45 | 4 |
+| 360d | 2025-12-06 | 1 | 13 | 195 | 20 | 75 | 16 |
+| last720d | 2024-12-11 | 22 | 113 | 225 | 85 | 146 | 175 |
 
 ## Release assets
 
@@ -73,7 +73,7 @@ Total: **21,659** lines of code across **271** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **61** distros on [repology.org](https://repology.org/project/gitleaks). **23** are ✅ on the latest upstream release, **32** are ⚠️ on an older version.
+Reported by **59** distros on [repology.org](https://repology.org/project/gitleaks). **23** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -98,4 +98,4 @@ Install metadata for gitleaks lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:53:54Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:48:24Z._
