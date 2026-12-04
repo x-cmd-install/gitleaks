@@ -38,7 +38,7 @@ Total: **21,659** lines of code across **271** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 31,508 · **Forks**: 2,431 · **Open issues**: 1,014 · **Contributors**: 215
+- **Stars**: 31,530 · **Forks**: 2,437 · **Open issues**: 1,014 · **Contributors**: 215
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **21,659** lines of code across **271** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 41 | 1 | 10 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 63 | 2 | 23 | 0 |
-| 90d | 2026-09-03 | 0 | 1 | 72 | 4 | 28 | 1 |
-| last180d | 2026-06-05 | 0 | 4 | 132 | 8 | 45 | 4 |
-| 360d | 2025-12-07 | 1 | 13 | 196 | 20 | 75 | 16 |
-| last720d | 2024-12-12 | 22 | 113 | 226 | 85 | 146 | 174 |
+| 30d | 2026-11-04 | 0 | 0 | 40 | 1 | 10 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 62 | 2 | 21 | 0 |
+| 90d | 2026-09-05 | 0 | 1 | 72 | 4 | 28 | 1 |
+| last180d | 2026-06-07 | 0 | 4 | 132 | 8 | 45 | 4 |
+| 360d | 2025-12-09 | 1 | 12 | 196 | 20 | 75 | 16 |
+| last720d | 2024-12-14 | 22 | 113 | 226 | 85 | 146 | 172 |
 
 ## Release assets
 
@@ -71,24 +71,6 @@ Total: **21,659** lines of code across **271** files in the top 5 languages.
 | [gitleaks_8.30.1_windows_x32.zip](https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_windows_x32.zip) | 7.5 MiB | `native/win/x64` |
 | [gitleaks_8.30.1_windows_x64.zip](https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_windows_x64.zip) | 8.0 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **58** distros on [repology.org](https://repology.org/project/gitleaks). **22** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `8.26.0` | ⚠️ outdated |
-| Debian 14 | `8.26.0` | ⚠️ outdated |
-| Debian 13 | `8.16.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `8.16.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `8.16.0` | ⚠️ outdated |
-| Arch | `8.30.1` | ✅ latest |
-| Homebrew | `8.30.1` | ✅ latest |
-| Fedora rawhide | `8.30.1` | ✅ latest |
-| Nix unstable | `8.30.1` | ✅ latest |
-| Alpine edge | `8.30.1` | ✅ latest |
-| openSUSE Tumbleweed | `8.30.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for gitleaks lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gitleaks` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -98,4 +80,4 @@ Install metadata for gitleaks lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:21:05Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T00:54:37Z._
