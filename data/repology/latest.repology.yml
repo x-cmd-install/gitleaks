@@ -1,3 +1,71 @@
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: gitleaks
+  binname: gitleaks
+  visiblename: gitleaks
+  version: 8.30.1
+  origversion: 8.30.1-1
+  status: newest
+  summary: Audit Git repos for secrets and keys
+  licenses:
+    - MIT
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: gitleaks
+  binnames:
+    - gitleaks
+  visiblename: gitleaks
+  version: 8.16.0
+  origversion: 8.16.0-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - foka@debian.org
+  categories:
+    - utils
+- repo: raspbian_stable
+  subrepo: main
+  srcname: gitleaks
+  binnames:
+    - gitleaks
+  visiblename: gitleaks
+  version: 8.16.0
+  origversion: 8.16.0-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - foka@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: gitleaks
+  binnames:
+    - gitleaks
+    - golang-github-gitleaks-gitleaks-dev
+  visiblename: gitleaks
+  version: 8.26.0
+  origversion: 8.26.0-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - foka@debian.org
+  categories:
+    - misc
+- repo: deepin_25
+  subrepo: community
+  srcname: gitleaks
+  binnames:
+    - gitleaks
+  visiblename: gitleaks
+  version: 8.16.0
+  origversion: 8.16.0-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - foka@debian.org
+  categories:
+    - misc
 - repo: alpine_edge
   subrepo: testing
   srcname: gitleaks
@@ -157,20 +225,6 @@
     - foka@debian.org
   categories:
     - misc
-- repo: deepin_25
-  subrepo: community
-  srcname: gitleaks
-  binnames:
-    - gitleaks
-  visiblename: gitleaks
-  version: 8.16.0
-  origversion: 8.16.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - foka@debian.org
-  categories:
-    - misc
 - repo: devuan_unstable
   subrepo: unstable/main
   srcname: gitleaks
@@ -283,22 +337,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: gitleaks
-  binnames:
-    - gitleaks
-    - gitleaks-debuginfo
-    - gitleaks-debugsource
-  visiblename: gitleaks
-  version: 8.28.0
-  origversion: 8.28.0-1.fc43
-  status: legacy
-  summary: Scan git repos (or files) for secrets using regex and entropy
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND MIT AND MPL-2.0
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: gitleaks
   binnames:
@@ -312,6 +350,22 @@
   summary: Scan git repos (or files) for secrets using regex and entropy
   licenses:
     - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: gitleaks
+  binnames:
+    - gitleaks
+    - gitleaks-debuginfo
+    - gitleaks-debugsource
+  visiblename: gitleaks
+  version: 8.28.0
+  origversion: 8.28.0-1.fc43
+  status: legacy
+  summary: Scan git repos (or files) for secrets using regex and entropy
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND MIT AND MPL-2.0
   categories:
     - Unspecified
 - repo: fedora_44
@@ -413,6 +467,15 @@
     - foka@debian.org
   categories:
     - misc
+- repo: scoop
+  subrepo: main
+  binname: gitleaks
+  visiblename: gitleaks
+  version: 8.30.1
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: macports
   srcname: security/gitleaks
   binname: gitleaks
@@ -439,17 +502,6 @@
   licenses:
     - MIT
 - repo: manjaro_testing
-  subrepo: extra
-  srcname: gitleaks
-  binname: gitleaks
-  visiblename: gitleaks
-  version: 8.30.1
-  origversion: 8.30.1-1
-  status: newest
-  summary: Audit Git repos for secrets and keys
-  licenses:
-    - MIT
-- repo: manjaro_unstable
   subrepo: extra
   srcname: gitleaks
   binname: gitleaks
@@ -516,6 +568,18 @@
     - christian@friedow.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: gitleaks
+  visiblename: gitleaks
+  version: 8.30.1
+  origversion: null
+  status: newest
+  summary: Scan git repos (or files) for secrets
+  maintainers:
+    - mail@fabian-affolter.ch
+    - christian@friedow.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: gitleaks
   visiblename: gitleaks
@@ -560,20 +624,6 @@
   categories:
     - Unspecified
 - repo: parrot
-  subrepo: parrot/main
-  srcname: gitleaks
-  binnames:
-    - gitleaks
-  visiblename: gitleaks
-  version: 8.16.0
-  origversion: 8.16.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - foka@debian.org
-  categories:
-    - misc
-- repo: parrot
   subrepo: parrot-updates/main
   srcname: gitleaks
   binnames:
@@ -587,22 +637,8 @@
     - foka@debian.org
   categories:
     - misc
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: gitleaks
-  binnames:
-    - gitleaks
-  visiblename: gitleaks
-  version: 8.16.0
-  origversion: 8.16.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - foka@debian.org
-  categories:
-    - utils
-- repo: raspbian_stable
-  subrepo: main
+- repo: parrot
+  subrepo: parrot/main
   srcname: gitleaks
   binnames:
     - gitleaks
@@ -615,30 +651,6 @@
     - foka@debian.org
   categories:
     - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: gitleaks
-  binnames:
-    - gitleaks
-    - golang-github-gitleaks-gitleaks-dev
-  visiblename: gitleaks
-  version: 8.26.0
-  origversion: 8.26.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - foka@debian.org
-  categories:
-    - misc
-- repo: scoop
-  subrepo: main
-  binname: gitleaks
-  visiblename: gitleaks
-  version: 8.30.1
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
 - repo: slackbuilds
   srcname: development/gitleaks
   visiblename: development/gitleaks
