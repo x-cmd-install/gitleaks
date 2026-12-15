@@ -1,57 +1,17 @@
-- repo: manjaro_unstable
-  subrepo: extra
+- repo: homebrew
   srcname: gitleaks
-  binname: gitleaks
   visiblename: gitleaks
   version: 8.30.1
-  origversion: 8.30.1-1
+  origversion: null
   status: newest
-  summary: Audit Git repos for secrets and keys
-  licenses:
-    - MIT
-- repo: pureos_landing
-  subrepo: landing/main
+  summary: Audit git repos for secrets
+- repo: homebrew
   srcname: gitleaks
-  binnames:
-    - gitleaks
   visiblename: gitleaks
-  version: 8.16.0
-  origversion: 8.16.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - foka@debian.org
-  categories:
-    - utils
-- repo: raspbian_stable
-  subrepo: main
-  srcname: gitleaks
-  binnames:
-    - gitleaks
-  visiblename: gitleaks
-  version: 8.16.0
-  origversion: 8.16.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - foka@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: gitleaks
-  binnames:
-    - gitleaks
-    - golang-github-gitleaks-gitleaks-dev
-  visiblename: gitleaks
-  version: 8.26.0
-  origversion: 8.26.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - foka@debian.org
-  categories:
-    - misc
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Audit git repos for secrets
 - repo: deepin_25
   subrepo: community
   srcname: gitleaks
@@ -66,6 +26,47 @@
     - foka@debian.org
   categories:
     - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: gitleaks
+  binnames:
+    - gitleaks
+    - golang-github-gitleaks-gitleaks-dev
+  visiblename: gitleaks
+  version: 8.26.0
+  origversion: 8.26.0-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - foka@debian.org
+  categories:
+    - misc
+- repo: alt_p11
+  srcname: gitleaks
+  binnames:
+    - gitleaks
+    - gitleaks-debuginfo
+  visiblename: gitleaks
+  version: 8.21.2
+  origversion: 8.21.2-alt1
+  status: outdated
+  summary: Protect and discover secrets using Gitleaks
+  maintainers:
+    - vt@altlinux.org
+  licenses:
+    - MIT
+  categories:
+    - Development/Tools
+- repo: gentoo_ovl_pentoo
+  srcname: dev-vcs/gitleaks
+  visiblename: dev-vcs/gitleaks
+  version: 8.18.0
+  origversion: null
+  status: outdated
+  maintainers:
+    - email@linxon.ru
+  categories:
+    - dev-vcs
 - repo: alpine_edge
   subrepo: testing
   srcname: gitleaks
@@ -131,22 +132,14 @@
     - alexaandru@gmail.com
   licenses:
     - MIT
-- repo: alt_p11
+- repo: gnuguix
   srcname: gitleaks
-  binnames:
-    - gitleaks
-    - gitleaks-debuginfo
+  binname: gitleaks
   visiblename: gitleaks
-  version: 8.21.2
-  origversion: 8.21.2-alt1
-  status: outdated
-  summary: Protect and discover secrets using Gitleaks
-  maintainers:
-    - vt@altlinux.org
-  licenses:
-    - MIT
-  categories:
-    - Development/Tools
+  version: 8.30.1
+  origversion: null
+  status: newest
+  summary: Secret scanner for files and git repositories
 - repo: altsisyphus
   srcname: gitleaks
   binnames:
@@ -225,21 +218,6 @@
     - foka@debian.org
   categories:
     - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: gitleaks
-  binnames:
-    - gitleaks
-    - golang-github-gitleaks-gitleaks-dev
-  visiblename: gitleaks
-  version: 8.26.0
-  origversion: 8.26.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - foka@debian.org
-  categories:
-    - misc
 - repo: fedora_40
   subrepo: updates
   srcname: gitleaks
@@ -305,6 +283,22 @@
   categories:
     - Unspecified
 - repo: fedora_42
+  subrepo: updates
+  srcname: gitleaks
+  binnames:
+    - gitleaks
+    - gitleaks-debuginfo
+    - gitleaks-debugsource
+  visiblename: gitleaks
+  version: 8.29.0
+  origversion: 8.29.0-1.fc42
+  status: outdated
+  summary: Scan git repos (or files) for secrets using regex and entropy
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND MIT AND MPL-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
   subrepo: release
   srcname: gitleaks
   binnames:
@@ -320,17 +314,17 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_42
-  subrepo: updates
+- repo: fedora_43
+  subrepo: release
   srcname: gitleaks
   binnames:
     - gitleaks
     - gitleaks-debuginfo
     - gitleaks-debugsource
   visiblename: gitleaks
-  version: 8.29.0
-  origversion: 8.29.0-1.fc42
-  status: outdated
+  version: 8.28.0
+  origversion: 8.28.0-1.fc43
+  status: legacy
   summary: Scan git repos (or files) for secrets using regex and entropy
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND MIT AND MPL-2.0
@@ -350,22 +344,6 @@
   summary: Scan git repos (or files) for secrets using regex and entropy
   licenses:
     - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0
-  categories:
-    - Unspecified
-- repo: fedora_43
-  subrepo: release
-  srcname: gitleaks
-  binnames:
-    - gitleaks
-    - gitleaks-debuginfo
-    - gitleaks-debugsource
-  visiblename: gitleaks
-  version: 8.28.0
-  origversion: 8.28.0-1.fc43
-  status: legacy
-  summary: Scan git repos (or files) for secrets using regex and entropy
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND MIT AND MPL-2.0
   categories:
     - Unspecified
 - repo: fedora_44
@@ -400,6 +378,20 @@
     - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0
   categories:
     - Unspecified
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: gitleaks
+  binnames:
+    - gitleaks
+  visiblename: gitleaks
+  version: 8.16.0
+  origversion: 8.16.0-1build1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - foka@debian.org
+  categories:
+    - universe/misc
 - repo: fedora_rawhide
   subrepo: development
   srcname: gitleaks
@@ -421,37 +413,13 @@
   binname: gitleaks
   visiblename: devel/gitleaks
   version: 8.30.1
-  origversion: 8.30.1_9
+  origversion: 8.30.1_10
   status: newest
   summary: Tool for detecting hardcoded secrets in git repositories
   maintainers:
     - yuri@freebsd.org
   categories:
     - devel
-- repo: gentoo_ovl_pentoo
-  srcname: dev-vcs/gitleaks
-  visiblename: dev-vcs/gitleaks
-  version: 8.18.0
-  origversion: null
-  status: outdated
-  maintainers:
-    - email@linxon.ru
-  categories:
-    - dev-vcs
-- repo: homebrew
-  srcname: gitleaks
-  visiblename: gitleaks
-  version: 8.30.1
-  origversion: null
-  status: newest
-  summary: Audit git repos for secrets
-- repo: homebrew
-  srcname: gitleaks
-  visiblename: gitleaks
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Audit git repos for secrets
 - repo: kali_rolling
   subrepo: main
   srcname: gitleaks
@@ -467,15 +435,6 @@
     - foka@debian.org
   categories:
     - misc
-- repo: scoop
-  subrepo: main
-  binname: gitleaks
-  visiblename: gitleaks
-  version: 8.30.1
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
 - repo: macports
   srcname: security/gitleaks
   binname: gitleaks
@@ -502,6 +461,17 @@
   licenses:
     - MIT
 - repo: manjaro_testing
+  subrepo: extra
+  srcname: gitleaks
+  binname: gitleaks
+  visiblename: gitleaks
+  version: 8.30.1
+  origversion: 8.30.1-1
+  status: newest
+  summary: Audit Git repos for secrets and keys
+  licenses:
+    - MIT
+- repo: manjaro_unstable
   subrepo: extra
   srcname: gitleaks
   binname: gitleaks
@@ -556,6 +526,20 @@
     - mail@fabian-affolter.ch
   licenses:
     - MIT
+- repo: ubuntu_24_04
+  subrepo: noble-updates/universe
+  srcname: gitleaks
+  binnames:
+    - gitleaks
+  visiblename: gitleaks
+  version: 8.16.0
+  origversion: 8.16.0-1ubuntu0.24.04.3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - foka@debian.org
+  categories:
+    - universe/misc
 - repo: nix_stable_26_05
   srcname: gitleaks
   visiblename: gitleaks
@@ -651,6 +635,58 @@
     - foka@debian.org
   categories:
     - misc
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: gitleaks
+  binnames:
+    - gitleaks
+  visiblename: gitleaks
+  version: 8.16.0
+  origversion: 8.16.0-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - foka@debian.org
+  categories:
+    - utils
+- repo: raspbian_stable
+  subrepo: main
+  srcname: gitleaks
+  binnames:
+    - gitleaks
+  visiblename: gitleaks
+  version: 8.16.0
+  origversion: 8.16.0-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - foka@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: gitleaks
+  binnames:
+    - gitleaks
+    - golang-github-gitleaks-gitleaks-dev
+  visiblename: gitleaks
+  version: 8.26.0
+  origversion: 8.26.0-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - foka@debian.org
+  categories:
+    - misc
+- repo: scoop
+  subrepo: main
+  binname: gitleaks
+  visiblename: gitleaks
+  version: 8.30.1
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: slackbuilds
   srcname: development/gitleaks
   visiblename: development/gitleaks
@@ -684,34 +720,6 @@
   summary: Detect secrets like passwords, API keys, and tokens in git repos and files
   maintainers:
     - gouranga.das.khulna@gmail.com
-- repo: ubuntu_24_04
-  subrepo: noble-updates/universe
-  srcname: gitleaks
-  binnames:
-    - gitleaks
-  visiblename: gitleaks
-  version: 8.16.0
-  origversion: 8.16.0-1ubuntu0.24.04.3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - foka@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: gitleaks
-  binnames:
-    - gitleaks
-  visiblename: gitleaks
-  version: 8.16.0
-  origversion: 8.16.0-1build1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - foka@debian.org
-  categories:
-    - universe/misc
 - repo: ubuntu_25_04
   subrepo: plucky/universe
   srcname: gitleaks
