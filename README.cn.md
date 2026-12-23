@@ -38,7 +38,7 @@ x install gitleaks
 
 ## 流行度
 
-- **Star**: 32,008 · **Fork**: 2,498 · **开放 issue**: 1,027 · **贡献者**: 215
+- **Star**: 32,036 · **Fork**: 2,500 · **开放 issue**: 1,027 · **贡献者**: 215
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install gitleaks
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 48 | 1 | 16 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 80 | 3 | 26 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 100 | 4 | 36 | 0 |
-| last180d | 2026-06-25 | 0 | 3 | 152 | 8 | 52 | 3 |
-| 360d | 2025-12-27 | 1 | 12 | 222 | 21 | 85 | 16 |
-| last720d | 2025-01-01 | 18 | 105 | 253 | 82 | 155 | 158 |
+| 30d | 2026-11-23 | 0 | 0 | 48 | 1 | 16 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 79 | 3 | 25 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 99 | 4 | 36 | 0 |
+| last180d | 2026-06-26 | 0 | 3 | 151 | 8 | 51 | 3 |
+| 360d | 2025-12-28 | 1 | 12 | 222 | 21 | 85 | 16 |
+| last720d | 2025-01-02 | 18 | 105 | 253 | 82 | 155 | 158 |
 
 ## Release 资产
 
@@ -71,24 +71,6 @@ x install gitleaks
 | [gitleaks_8.30.1_windows_x32.zip](https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_windows_x32.zip) | 7.5 MiB | `native/win/x64` |
 | [gitleaks_8.30.1_windows_x64.zip](https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_windows_x64.zip) | 8.0 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/gitleaks) 上共有 **60** 个发行版报告此项目。**24** 个 ✅ 已是最新上游版本，**31** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `8.26.0` | ⚠️ outdated |
-| Debian 14 | `8.26.0` | ⚠️ outdated |
-| Debian 13 | `8.16.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `8.16.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `8.16.0` | ⚠️ outdated |
-| Arch | `8.30.1` | ✅ latest |
-| Homebrew | `8.30.1` | ✅ latest |
-| Fedora rawhide | `8.30.1` | ✅ latest |
-| Nix unstable | `8.30.1` | ✅ latest |
-| Alpine edge | `8.30.1` | ✅ latest |
-| openSUSE Tumbleweed | `8.30.1` | ✅ latest |
-
 ## 改进这些数据
 
 gitleaks 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `gitleaks` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -98,4 +80,4 @@ gitleaks 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:29:30Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T05:47:04Z._
