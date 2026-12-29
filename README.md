@@ -38,22 +38,22 @@ Total: **21,659** lines of code across **271** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 32,197 · **Forks**: 2,525 · **Open issues**: 1,028 · **Contributors**: 215
+- **Stars**: 32,222 · **Forks**: 2,527 · **Open issues**: 1,028 · **Contributors**: 215
 
 ## Totals (cumulative)
 
-- **Releases**: 190 · **Merged PRs**: 698 · **Open PRs**: 307 · **Closed issues**: 723 · **Open issues**: 305 · **Commits**: 1293
+- **Releases**: 190 · **Merged PRs**: 698 · **Open PRs**: 305 · **Closed issues**: 723 · **Open issues**: 305 · **Commits**: 1293
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 43 | 1 | 16 | 0 |
-| last60d | 2026-10-29 | 0 | 0 | 80 | 3 | 23 | 0 |
-| 90d | 2026-09-29 | 0 | 0 | 101 | 4 | 37 | 0 |
-| last180d | 2026-07-01 | 0 | 3 | 154 | 8 | 52 | 3 |
-| 360d | 2026-01-02 | 1 | 12 | 225 | 21 | 85 | 16 |
-| last720d | 2025-01-07 | 18 | 105 | 256 | 82 | 156 | 157 |
+| 30d | 2026-11-29 | 0 | 0 | 43 | 1 | 14 | 0 |
+| last60d | 2026-10-30 | 0 | 0 | 83 | 3 | 22 | 0 |
+| 90d | 2026-09-30 | 0 | 0 | 102 | 4 | 37 | 0 |
+| last180d | 2026-07-02 | 0 | 3 | 157 | 8 | 51 | 3 |
+| 360d | 2026-01-03 | 1 | 12 | 223 | 21 | 85 | 16 |
+| last720d | 2025-01-08 | 18 | 105 | 254 | 81 | 155 | 157 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for gitleaks lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:56:01Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:54:44Z._
